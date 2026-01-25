@@ -5,13 +5,14 @@
     android:id="@+id/drawerLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#000000">
+    android:background="@color/background_blue_black">
 
     <!-- MAIN CONTENT -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:fitsSystemWindows="true">
 
         <!-- TOOLBAR -->
         <com.google.android.material.appbar.MaterialToolbar
@@ -20,7 +21,8 @@
             android:layout_height="?attr/actionBarSize"
             android:background="#121212"
             android:elevation="4dp"
-            app:title="Solar Monitor"
+            android:fitsSystemWindows="true"
+            app:title="Solar Buddy"
             app:titleTextColor="#FFFFFF"
             app:navigationIcon="@drawable/ic_menu" />
 
@@ -29,7 +31,7 @@
             android:id="@+id/fragmentContainer"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="#000000" />
+            android:background="@color/background_blue_black" />
 
     </LinearLayout>
 

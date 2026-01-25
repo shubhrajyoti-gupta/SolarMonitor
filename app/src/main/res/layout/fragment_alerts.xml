@@ -4,15 +4,16 @@
     android:layout_height="match_parent"
     android:background="#000000"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="8dp">
 
     <TextView
         style="@style/SectionTitle"
-        android:text="Alerts &amp; Notifications" />
+        android:text="🔔 Alerts and  Notifications" />
 
     <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewAlerts"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="#1A1A1A" />
+        android:background="#121A28" />
 
 </LinearLayout>

@@ -4,18 +4,22 @@
         <item
             android:id="@+id/nav_analytics"
             android:icon="@drawable/ic_dashboard"
-            android:title="Analytics" />
+            android:title="Real-Time Monitoring"
+            android:textColor="@color/nav_text_color" />
         <item
-            android:id="@+id/nav_schedule"
-            android:icon="@drawable/ic_timer"
-            android:title="Schedule Load Activation" />
+            android:id="@+id/nav_control"
+            android:icon="@drawable/ic_power"
+            android:title="Control Load"
+            android:textColor="@color/nav_text_color" />
         <item
             android:id="@+id/nav_alerts"
             android:icon="@drawable/ic_notifications"
-            android:title="Alerts &amp; Notifications" />
+            android:title="Alerts &amp; Notifications"
+            android:textColor="@color/nav_text_color" />
         <item
             android:id="@+id/nav_graphs"
             android:icon="@drawable/ic_show_chart"
-            android:title="Graphs" />
+            android:title="Live Graphs"
+            android:textColor="@color/nav_text_color" />
     </group>
 </menu>

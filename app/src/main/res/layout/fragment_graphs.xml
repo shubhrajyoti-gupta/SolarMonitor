@@ -1,31 +1,111 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#000000"
-    android:orientation="vertical"
-    android:padding="16dp">
+    android:background="#0A0E17"
+    android:padding="8dp">
 
-    <TextView
-        style="@style/SectionTitle"
-        android:text="📊 Energy Graphs" />
-
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:background="#1A1A1A"
-        android:gravity="center"
-        android:text="Panel Power Graph\n[Placeholder]"
-        android:textColor="#CCCCCC"
-        android:layout_marginTop="16dp" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:background="#1A1A1A"
-        android:gravity="center"
-        android:text="Battery % Graph\n[Placeholder]"
-        android:textColor="#CCCCCC"
-        android:layout_marginTop="16dp" />
+        <!-- Graph 1: Panel Voltage -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Panel Voltage (Field 1)" />
+        <ImageView
+            android:id="@+id/ivGraph1"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
 
-</LinearLayout>
+        <!-- Graph 2: Panel Current -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Panel Current (Field 2)" />
+        <ImageView
+            android:id="@+id/ivGraph2"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 3: Panel Power -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Panel Power (Field 3)" />
+        <ImageView
+            android:id="@+id/ivGraph3"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 4: Panel Energy -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Panel Energy (Field 4)" />
+        <ImageView
+            android:id="@+id/ivGraph4"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 5: Battery Voltage -->
+        <!-- Graph 5: Battery Temperature -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Battery Temperature (Field 5)" />
+        <ImageView
+            android:id="@+id/ivGraph5"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 6: Battery % -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Battery % (Field 6)" />
+        <ImageView
+            android:id="@+id/ivGraph6"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 7: Load Current -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Load Current (Field 7)" />
+        <ImageView
+            android:id="@+id/ivGraph7"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Graph 8: Load Power -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="📊 Load Power (Field 8)" />
+        <ImageView
+            android:id="@+id/ivGraph8"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#121A28"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>

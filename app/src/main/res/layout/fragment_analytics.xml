@@ -3,7 +3,8 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/swipeRefresh"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#000000">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -60,44 +61,6 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:text="0.00 V"
-                            android:textSize="20sp"
-                            android:textStyle="bold"
-                            android:textColor="#00FFA0"
-                            android:layout_marginTop="4dp"/>
-
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
-
-                <!-- Panel Current -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_columnWeight="1"
-                    android:layout_margin="8dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="6dp"
-                    app:cardBackgroundColor="#1A1A1A"
-                    xmlns:app="http://schemas.android.com/apk/res-auto"
-                    xmlns:android="http://schemas.android.com/apk/res/android">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
-                        <TextView
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:text="Panel Current"
-                            android:textSize="14sp"
-                            android:textColor="#CCCCCC"/>
-
-                        <TextView
-                            android:id="@+id/tvPanelCurrent"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:text="0.00 A"
                             android:textSize="20sp"
                             android:textStyle="bold"
                             android:textColor="#00FFA0"
@@ -196,7 +159,7 @@
                 android:rowCount="1"
                 android:padding="8dp">
 
-                <!-- Battery Voltage -->
+                <!-- Battery Temperature -->
                 <androidx.cardview.widget.CardView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -217,7 +180,7 @@
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="Battery Voltage"
+                            android:text="Battery Temperature"
                             android:textSize="14sp"
                             android:textColor="#CCCCCC"/>
 
@@ -225,7 +188,7 @@
                             android:id="@+id/tvBatteryVoltage"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="0.00 V"
+                            android:text="0.00 °C"
                             android:textSize="20sp"
                             android:textStyle="bold"
                             android:textColor="#00FFA0"

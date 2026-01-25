@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Deep Black with Blue Tint -->
+    <color name="background_blue_black">#0A0E17</color>
+    <!-- Slightly lighter for cards -->
+    <color name="card_blue_black">#121A28</color>
+    <!-- Keep your neon green for accents -->
+    <color name="accent_green">#00FFA0</color>
 </resources>

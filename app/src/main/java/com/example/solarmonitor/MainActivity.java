@@ -51,10 +51,11 @@ public class MainActivity extends AppCompatActivity {
         navView.setNavigationItemSelectedListener(item -> {
             Fragment fragment = null;
             int id = item.getItemId();
+
             if (id == R.id.nav_analytics) {
                 fragment = new AnalyticsFragment();
-            } else if (id == R.id.nav_schedule) {
-                fragment = new ScheduleFragment();
+            } else if (id == R.id.nav_control) {
+                fragment = new ControlFragment();
             } else if (id == R.id.nav_alerts) {
                 fragment = new AlertsFragment();
             } else if (id == R.id.nav_graphs) {
