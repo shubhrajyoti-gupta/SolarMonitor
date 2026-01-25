@@ -180,6 +180,26 @@ This project was developed as part of an IoT academic project combining:
 
 ---
 
+---
+
+## 🎨 App UI (Screenshots)
+
+### 🏠 Splash Screen
+![Splash Screen](ui/splash.png)
+
+### 📊 Dashboard
+![Dashboard](ui/dashboard.png)
+
+### 🚨 Alerts Screen
+![Alerts](ui/alerts.png)
+
+### 🎛️ Control Panel
+![Control Panel](ui/control.png)
+
+---
+
+
+
 ## 🧩 Future Enhancements
 
 - Push notifications for alerts
