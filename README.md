@@ -185,16 +185,16 @@ This project was developed as part of an IoT academic project combining:
 ## 🎨 App UI (Screenshots)
 
 ### 🏠 Splash Screen
-![Splash Screen](ui/splash.png)
+![Splash Screen](UI/splash.png)
 
 ### 📊 Dashboard
-![Dashboard](ui/dashboard.png)
+![Dashboard](UI/dashboard.png)
 
 ### 🚨 Alerts Screen
-![Alerts](ui/alerts.png)
+![Alerts](UI/Alerts.png)
 
 ### 🎛️ Control Panel
-![Control Panel](ui/control.png)
+![Control Panel](UI/control.png)
 
 ---
 
